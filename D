@@ -1,0 +1,65 @@
+Here's a second version, rewritten to match the Intercos page bullet for bullet. Each point leads with a bold claim backed by a number, the history has dated sub-points like Intercos, and all eight tiles carry a figure.
+
+**Strapline**
+Investindustrial-backed, €1.2bn value-added food ingredients platform, a one-stop partner from R&D to manufacturing for food artisans and manufacturers worldwide
+
+**Company Overview**
+
+▪ **Formed in Jul-25 when Investindustrial combined CSM Ingredients and Italcanditi. Nexture is a Milan-based B2B partner that designs and makes value-added ingredients and semi-finished solutions** for bakery, pastry, gelato, dairy and food manufacturers
+ – Portfolio of 12 brands with over a century of know-how, incl. Sipral (1953), Prodotti Rubicone (1959), Italcanditi (1963), Frulact (1987), Comprital, CSM Ingredients and HIFOOD
+
+▪ **Diversified customer base across four channels (artisanal, industrial, retail and foodservice) and 12 end-segments**, from bread and pastry to gelato, fresh dairy, plant-based and beverages
+ – Frulact adds blue-chip, large-scale food manufacturers, opening cross-selling across the group
+
+▪ **Mix shifting to higher-margin value-added ingredients**: 62.5% of 9M-26 PF sales (+3.6pp YoY), growing +6.2% while low-margin core products are pruned (–8.6%)
+ – Fruit-based +8.0% and gelato +17.3% YoY in 9M-26
+
+▪ **Global footprint of 29 plants across 4 continents and 25 innovation and development centres. Nexture employs 2,800+ people and reaches 120+ countries**
+ – c.81% of sales in Europe (Italy and DACH c.44%); North America +16% YoY, helped by Frulact's plant in Utah
+
+▪ **Innovation-led model**: €24.5m R&D spend; award-winning patented solutions (Meltec® sugar replacement, Proteios plant proteins); "Generate" start-up hub
+ – 2026 launches incl. a GLP-1 product range (first global campaign) and Creami® fillings combining Sipral and CSM know-how
+
+▪ **Backed by Investindustrial since 2019**, which put €303m of equity into the 2026 acquisitions. Funded with €925m of senior secured bonds due Jul-32 (B / B2 / B+)
+
+▪ **Built through buy-and-build, with PF adj. EBITDA up from €151m (13.3% margin) in FY24 to €193m (16.4%) LTM Sep-26**
+ – 2019: Italcanditi and Prodotti Rubicone (70%)
+ – 2020: Comprital, a leading artisanal gelato brand
+ – 2021: CSM Ingredients carved out of CSM Bakery Solutions (c.€500m sales)
+ – 2022: HIFOOD, clean-label functional ingredients
+ – Jul-25: Nexture formed; €425m bond debut
+ – Mar/Apr-26: Frulact (€626m) and Sipral (€190m), funded with a €500m bond and equity
+
+▪ **Next leg is integration and bolt-ons**: €36m of synergies and US ramp-up take run-rate EBITDA to €229m (19.5% margin); La Crema (Dubai, €13m sales) signed Sep-26 as the first Middle East plant
+
+**Key Figures**
+
+| Row 1 (blue, financials) | Row 2 (navy, platform) |
+|---|---|
+| **€1,174m**: LTM Sep-26 PF Revenues⁽¹⁾ | **62.5%**: of 9M-26 PF Sales from Value-Added Ingredients |
+| **€193m**: LTM Sep-26 PF Adj. EBITDA⁽¹⁾ | **29 \| 25**: Manufacturing Plants \| Innovation & Development Centres |
+| **16.4%**: PF Adj. EBITDA Margin (+310bps vs FY24) | **120+**: Countries Reached, 2,800+ Employees |
+| **€229m**: PF Run-Rate Adj. EBITDA (19.5% Margin)⁽²⁾ | **92%**: Cash Conversion (LTM Sep-26)⁽³⁾ |
+
+Alternatives for row 2, depending on your angle:
+- **€816m**: 2026 acquisitions (Frulact and Sipral)
+- **3.9x**: net leverage on run-rate EBITDA
+
+**Key Management** (to replace the yellow TBU box)
+
+| Name | Role | Since |
+|---|---|---|
+| Gabriele Del Torchio | Executive Chairman | Group CEO until Mar-26 |
+| Valerie Diele-Braun | Group CEO | Mar-26 |
+| Diego Meneghetti | Group CFO | Apr-26 |
+| Santi Carlino | Chief HR Officer | Sep-26 |
+
+**Footer**
+- Source: Company information (Bondholder Report 9M-26, FY2025 and H1-26 Results Presentations, Corporate Presentation Sep-26), press releases.
+- Note: (1) Pro forma for the Frulact and Sipral acquisitions as if completed at the start of the period. (2) Includes €32.5m of management-estimated synergies and €3.7m of US ramp-up. (3) Cash conversion / PF Adj. EBITDA, as defined by the company.
+
+**Points to be aware of:**
+- **No market-rank claims.** Nexture's documents only describe it as "a leading international platform", so there's no "#1" tile. The share of sales from value-added ingredients stands in as the main positioning figure.
+- **No customer data.** Nexture doesn't disclose customer counts or concentration, so the Intercos "no single client >10%" line has no equivalent.
+
+If you attach the .pptx, I can put this straight into the slide and add a matching back-up tab.
