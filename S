@@ -1,7 +1,0 @@
-Elliott seems to have taken the PepsiCo page down. That's likely because of the settlement, when PepsiCo agreed with Elliott to cut costs and streamline its product lineup, avoiding a protracted proxy battle in December 2025. Here are some other places to look:
-
-- **web.archive.org/web/2025/https://elliottletters.com/pepsico**: an archived copy of the original page. The PDF links on it should still open.
-- **scribd.com/document/910695113**: a user upload of "Elliott's Perspectives on PepsiCo" (75 pages). It's a third-party copy, so check it against the original if you can. Scribd may also be blocked on a work network.
-- **prnewswire.com/news-releases/elliott-sends-presentation-to-board-of-directors-of-pepsico-inc-302543745.html**: the press release with the full letter text, but not the deck.
-
-The deck's full title is "Elliott's Perspectives on PepsiCo", dated 2 September 2025, if you need to search for it on FactSet, Bloomberg (BI or news attachments) or your internal research portal. Those are probably the most reliable options from your RBC desk.
